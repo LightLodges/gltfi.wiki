@@ -20,4 +20,15 @@ Benefits of Glt.fi:
 
 This is an open source repo and contributions and refinements are welcome. This text has been written in alliance with ChatGPT and many groups of humans.
 
+Extensions for glTF that we're tracking in collaboration with other groups for future development include:
+3D Asset Interoperability Working Group at Metaverse Standards Forum (currently in oversight review for charter)
+Khronos PBR extensions:
+- specular anisotropic
+- subsurface scattering
+- diffuse transmission
+[OMI glTF Extensions](https://github.com/omigroup/gltf-extensions):
+- KHR Audio
+- OMI_Collider
+- OMI_Physics_Body
+
 The 3D web and open metaverse are the future of the internet, and glt.fi is an essential component for their success. By providing a decentralized and open-source platform for sharing and accessing 3D assets, glt.fi has the potential to revolutionize the way we interact, communicate, and collaborate online. We believe that glt.fi is an invaluable tool for the 3D web and open metaverse, and we hope that with your support, we can bring it to fruition.
